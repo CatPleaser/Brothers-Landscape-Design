@@ -100,7 +100,7 @@ function renderServiceCards(services, containerId) {
           <span class="eyebrow service-card__tag">${s.tag}</span>
           <h3 class="service-card__title">${s.title}</h3>
           <p class="service-card__body">${s.short}</p>
-          <a href="/services.html#${s.id}" class="service-card__link" aria-label="Learn more about ${s.title}">
+           <a href="services.html#${s.id}" class="service-card__link" aria-label="Learn more about ${s.title}">
             Learn More <span aria-hidden="true">→</span>
           </a>
         </div>
@@ -122,7 +122,7 @@ function renderProjectCards(projects, containerId) {
             <img src="${p.image}" alt="${p.title} — project in ${p.location}" loading="lazy" width="600" height="400" class="project-card__img">
             <div class="project-card__overlay" aria-hidden="true">
               <span class="project-card__tag-pill">${p.tag}</span>
-              <a href="/projects.html#${p.id}" class="btn btn--white btn--sm">View Project →</a>
+               <a href="projects.html#${p.id}" class="btn btn--white btn--sm">View Project →</a>
             </div>
           </div>
           <div class="project-card__meta">
@@ -163,7 +163,7 @@ function renderServiceRows(services, containerId) {
         <span class="service-row__tag">${s.tag}</span>
         <h3 class="service-row__title">${s.title}</h3>
         <p class="service-row__body">${s.long}</p>
-        <a href="/contact.html" class="btn btn--primary" style="margin-top:1rem">Request a Quote</a>
+         <a href="contact.html" class="btn btn--primary" style="margin-top:1rem">Request a Quote</a>
       </div>
     </div>
   `).join('');
