@@ -9,17 +9,23 @@
     "optimize-images": "node scripts/optimize-images.js",
     "build:sitemap": "node scripts/generate-sitemap.js"
   },
-  "keywords": ["landscape", "masonry", "san-diego", "website"],
+  "keywords": [
+    "landscape",
+    "masonry",
+    "san-diego",
+    "website"
+  ],
   "author": "Brothers Landscape & Design",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.18.2",
     "ajv": "^8.17.1",
-    "uuid": "^9.0.0",
-    "express-basic-auth": "^1.2.1"
+    "ajv-formats": "^3.0.1",
+    "express": "^4.18.2",
+    "express-basic-auth": "^1.2.1",
+    "uuid": "^9.0.0"
   },
   "devDependencies": {
-    "sharp": "^0.33.0",
-    "glob": "^10.3.10"
+    "glob": "^10.3.10",
+    "sharp": "^0.33.0"
   }
 }

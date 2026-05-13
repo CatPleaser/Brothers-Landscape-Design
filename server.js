@@ -9,6 +9,7 @@ const fs         = require('fs').promises;
 const path       = require('path');
 const { v4: uuidv4 } = require('uuid');
 const Ajv        = require('ajv');
+const addFormats = require('ajv-formats');
 const basicAuth  = require('express-basic-auth');
 
 const app = express();
@@ -22,6 +23,7 @@ app.use(express.static(__dirname));
 const quoteSchema   = require('./data/schemas/quote.json');
 const bookingSchema = require('./data/schemas/booking.json');
 const ajv = new Ajv({ allErrors: true, strict: false });
+addFormats(ajv); // adds email, date, date-time, etc.
 const validateQuote   = ajv.compile(quoteSchema);
 const validateBooking = ajv.compile(bookingSchema);
 
