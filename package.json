@@ -6,8 +6,11 @@
   "scripts": {
     "start": "node server.js",
     "init-db": "node scripts/db-init.js",
+    "seed-demo": "node scripts/seed-demo.js",
     "optimize-images": "node scripts/optimize-images.js",
-    "build:sitemap": "node scripts/generate-sitemap.js"
+    "map-images": "node scripts/map-images.js",
+    "build:sitemap": "node scripts/generate-sitemap.js",
+    "install-all": "npm install && node scripts/generate-placeholders.js && npm run map-images && npm run optimize-images && npm run init-db && npm run seed-demo && npm run build:sitemap"
   },
   "keywords": [
     "landscape",
