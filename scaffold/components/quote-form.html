@@ -1,0 +1,133 @@
+<!-- Quote Request Form · Multi-step · 3 steps · POST to /api/quotes -->
+<section class="quote-section" aria-labelledby="form-heading">
+  <div class="quote-section__inner">
+    <!-- Form Panel -->
+    <div class="quote-form-wrap">
+      <h2 class="quote-form__heading" id="form-heading">Request a Free Quote</h2>
+
+      <!-- Step Indicator -->
+      <div class="form-steps" aria-label="Form progress" role="list">
+        <div class="form-step form-step--active" data-step="1" role="listitem">
+          <span class="form-step__num">1</span>
+          <span class="form-step__label">Your Info</span>
+        </div>
+        <div class="form-step" data-step="2" role="listitem">
+          <span class="form-step__num">2</span>
+          <span class="form-step__label">Project Details</span>
+        </div>
+        <div class="form-step" data-step="3" role="listitem">
+          <span class="form-step__num">3</span>
+          <span class="form-step__label">Confirm</span>
+        </div>
+      </div>
+
+      <form id="quote-form" novalidate aria-live="polite">
+        <!-- Step 1: Personal Info -->
+        <fieldset class="form-fieldset" data-step-panel="1">
+          <legend class="sr-only">Your contact information</legend>
+          <div class="field-group">
+            <label for="qf-name" class="field-label">Full Name <span aria-label="required">*</span></label>
+            <input type="text"  id="qf-name"  name="name"    class="field-input" required autocomplete="name" placeholder="Jane Smith">
+          </div>
+          <div class="field-group">
+            <label for="qf-email" class="field-label">Email Address <span aria-label="required">*</span></label>
+            <input type="email" id="qf-email" name="email"   class="field-input" required autocomplete="email" placeholder="jane@email.com">
+          </div>
+          <div class="field-group">
+            <label for="qf-phone" class="field-label">Phone Number <span aria-label="required">*</span></label>
+            <input type="tel"   id="qf-phone" name="phone"   class="field-input" required autocomplete="tel"   placeholder="(619) 000-0000">
+          </div>
+          <div class="field-group">
+            <label for="qf-address" class="field-label">Property Address</label>
+            <input type="text"  id="qf-address" name="property_address" class="field-input" autocomplete="street-address" placeholder="3311 46th St, San Diego, CA">
+          </div>
+        </fieldset>
+
+        <!-- Step 2: Project Details -->
+        <fieldset class="form-fieldset form-fieldset--hidden" data-step-panel="2">
+          <legend class="sr-only">Your project details</legend>
+          <div class="field-group">
+            <label for="qf-service" class="field-label">Service Type <span aria-label="required">*</span></label>
+            <select id="qf-service" name="service_type" class="field-input field-select" required>
+              <option value="">Select a service…</option>
+              <option value="masonry">Brick &amp; Masonry Works</option>
+              <option value="sodding">Sodding / Turf Installation</option>
+              <option value="seeding">Seeding / Lawn Establishment</option>
+              <option value="new-construction">New Construction Services</option>
+              <option value="renovation">Renovation / Restoration</option>
+              <option value="multiple">Multiple Services / Full Project</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="qf-description" class="field-label">Project Description <span aria-label="required">*</span></label>
+            <textarea id="qf-description" name="description" class="field-input field-textarea" required rows="4" placeholder="Describe your project, property size, current conditions, and goals…"></textarea>
+          </div>
+          <div class="field-group">
+            <label for="qf-budget" class="field-label">Estimated Budget Range</label>
+            <select id="qf-budget" name="budget_range" class="field-input field-select">
+              <option value="">Select a range…</option>
+              <option value="under-2k">Under $2,000</option>
+              <option value="2k-5k">$2,000–$5,000</option>
+              <option value="5k-15k">$5,000–$15,000</option>
+              <option value="15k-30k">$15,000–$30,000</option>
+              <option value="30k-plus">$30,000+</option>
+              <option value="unsure">Not sure yet</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="qf-start" class="field-label">Preferred Start Date</label>
+            <input type="date" id="qf-start" name="preferred_start" class="field-input">
+          </div>
+          <div class="field-group">
+            <label for="qf-source" class="field-label">How did you hear about us?</label>
+            <select id="qf-source" name="referral_source" class="field-input field-select">
+              <option value="">Select…</option>
+              <option value="google">Google Search</option>
+              <option value="referral">Friend / Neighbor Referral</option>
+              <option value="yard-sign">Yard Sign</option>
+              <option value="social">Social Media</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <!-- Step 3: Confirmation -->
+        <fieldset class="form-fieldset form-fieldset--hidden" data-step-panel="3">
+          <legend class="sr-only">Confirm your submission</legend>
+          <div class="confirm-summary" id="confirm-summary" aria-live="polite">
+            <!-- Populated by JS before showing step 3 -->
+          </div>
+          <label class="field-checkbox">
+            <input type="checkbox" name="consent" id="qf-consent" required>
+            <span>I agree to be contacted by Brothers Landscape & Design regarding my quote request.</span>
+          </label>
+        </fieldset>
+
+        <!-- Navigation Buttons -->
+        <div class="form-nav">
+          <button type="button" class="btn btn--ghost form-nav__prev" id="form-prev" style="display:none">← Back</button>
+          <button type="button" class="btn btn--primary form-nav__next" id="form-next">Next Step →</button>
+          <button type="submit" class="btn btn--primary form-nav__submit" id="form-submit" style="display:none">
+            Send My Request
+            <span class="btn__icon" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <!-- Success Message (hidden until submission) -->
+        <div class="form-success" id="form-success" role="alert" aria-live="assertive" hidden>
+          <p>✅ Thank you! We'll be in touch within 1 business day to schedule your free site assessment.</p>
+        </div>
+      </form>
+    </div>
+
+    <!-- Info Panel (right side desktop) -->
+    <div class="quote-info-panel">
+      <h3 class="quote-info-panel__heading">Contact Information</h3>
+      <address class="quote-info-panel__address">
+        <p><strong>Address</strong><br>3311 46th St<br>San Diego, CA 92105</p>
+        <p><strong>Phone</strong><br><a href="tel:+16193664748">+1 619 366 4748</a></p>
+        <p><strong>Hours</strong><br>Mon–Sat 08:00–17:00<br>Sunday Closed</p>
+      </address>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+{
+  "generated_by": "Claude · palette extraction skill",
+  "concept": "Editorial Luxury — warm earthy naturals with deep forest authority",
+  "palette": {
+    "primary":        { "hex": "#2C4A2E", "name": "Forest Canopy",  "usage": "CTA backgrounds, primary buttons, nav active state, section accents" },
+    "primary-light":  { "hex": "#3D6640", "name": "Moss Green",     "usage": "Hover states for primary, secondary headings on dark surfaces" },
+    "secondary":      { "hex": "#8B6914", "name": "Harvest Gold",   "usage": "Eyebrow tags, icon fills, highlight spans, badge borders" },
+    "accent":         { "hex": "#C17F3B", "name": "Terracotta Amber","usage": "Warm photo overlays, decorative rule lines, stat numbers" },
+    "background":     { "hex": "#F7F4EF", "name": "Linen Cream",    "usage": "Page background, card backgrounds on dark sections" },
+    "surface":        { "hex": "#EDE9E2", "name": "Stone Dust",     "usage": "Alternate section backgrounds, input field backgrounds" },
+    "dark":           { "hex": "#161914", "name": "Night Soil",     "usage": "Dark section backgrounds, footer background" },
+    "text":           { "hex": "#1A1A18", "name": "Rich Earth",     "usage": "Body copy, headings on light backgrounds" },
+    "text-muted":     { "hex": "#6B6B5E", "name": "Sage Shadow",   "usage": "Subheadings, captions, placeholder text, metadata" },
+    "border":         { "hex": "#D8D3CA", "name": "Dry Clay",       "usage": "Hairline borders, dividers, card strokes" },
+    "white":          { "hex": "#FDFCFA", "name": "Chalk",          "usage": "Text on dark backgrounds, icon fills on dark" }
+  },
+  "css_variables": {
+    "comment": "Place in :root inside src/css/main.css",
+    "variables": {
+      "--clr-primary":       "#2C4A2E",
+      "--clr-primary-light": "#3D6640",
+      "--clr-secondary":     "#8B6914",
+      "--clr-accent":        "#C17F3B",
+      "--clr-bg":            "#F7F4EF",
+      "--clr-surface":       "#EDE9E2",
+      "--clr-dark":          "#161914",
+      "--clr-text":          "#1A1A18",
+      "--clr-text-muted":    "#6B6B5E",
+      "--clr-border":        "#D8D3CA",
+      "--clr-white":         "#FDFCFA"
+    }
+  }
+}

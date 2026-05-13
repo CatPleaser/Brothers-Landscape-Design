@@ -1,0 +1,24 @@
+<!-- Gallery Component · Project filter bar + grid -->
+<section class="gallery-section section" aria-labelledby="gallery-headline">
+  <div class="container">
+    <div class="section__header">
+      <span class="eyebrow" data-content-key="projects_hero.eyebrow">Recent Work</span>
+      <h2 class="section__headline" id="gallery-headline" data-content-key="projects_hero.headline">From Concept to Completion</h2>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar" role="group" aria-label="Filter projects by type">
+      <button class="filter-btn filter-btn--active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="Masonry">Masonry</button>
+      <button class="filter-btn" data-filter="Turf">Turf</button>
+      <button class="filter-btn" data-filter="Seeding">Seeding</button>
+      <button class="filter-btn" data-filter="New Construction">New Construction</button>
+      <button class="filter-btn" data-filter="Renovation">Renovation</button>
+    </div>
+
+    <!-- Project Grid (populated by JS) -->
+    <div class="project-grid" id="project-grid" data-content-key="projects_list">
+      <!-- Project cards injected by renderProjectCards() -->
+    </div>
+  </div>
+</section>

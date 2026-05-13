@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.log
+.env
+data/db/*.json
+!data/db/quotes.json
+!data/db/bookings.json
+# Keep demo seeds but not runtime edited DB? Actually we seeded DB with demo data; any changes to DB in dev shouldn't be committed typically. I'll keep DB files but they might be modified by running server. Suggest ignoring them after seed? Simpler: ignore changes to data/db/*.json to avoid committing user submissions. But seed data is in demo_quotes.json, not in db files. We'll ignore:
+data/db/*

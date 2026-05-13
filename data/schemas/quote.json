@@ -1,0 +1,30 @@
+{
+  "generated_by": "Claude · data schema skill",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "QuoteRequest",
+  "type": "object",
+  "required": ["name", "email", "phone", "service_type", "description"],
+  "properties": {
+    "id":               { "type": "string",  "description": "UUID v4, generated server-side" },
+    "name":             { "type": "string",  "minLength": 2, "maxLength": 120 },
+    "email":            { "type": "string",  "format": "email" },
+    "phone":            { "type": "string",  "pattern": "^[\\+\\d\\s\\(\\)\\-]{7,20}$" },
+    "property_address": { "type": "string",  "maxLength": 255 },
+    "service_type":     { "type": "string",  "enum": ["masonry","sodding","seeding","new-construction","renovation","multiple"] },
+    "description":      { "type": "string",  "minLength": 10, "maxLength": 2000 },
+    "budget_range":     { "type": "string",  "enum": ["under-2k","2k-5k","5k-15k","15k-30k","30k-plus","unsure",""] },
+    "preferred_start":  { "type": "string",  "format": "date", "description": "YYYY-MM-DD" },
+    "referral_source":  { "type": "string",  "enum": ["google","referral","yard-sign","social","other",""] },
+    "consent":          { "type": "boolean" },
+    "submitted_at":     { "type": "string",  "format": "date-time" },
+    "status":           { "type": "string",  "enum": ["new","contacted","quoted","won","lost"], "default": "new" },
+    "notes":            { "type": "string",  "maxLength": 5000, "description": "Internal admin notes" }
+  },
+  "additionalProperties": false,
+  "api_endpoints": {
+    "POST /api/quotes":        "Create a new quote request; returns 201 + {id}",
+    "GET  /api/quotes":        "List all (admin only); supports ?status= filter; returns 200 + array",
+    "GET  /api/quotes/:id":    "Get single quote; returns 200 + object or 404",
+    "PATCH /api/quotes/:id":   "Update status or notes (admin only); returns 200 + updated object"
+  }
+}

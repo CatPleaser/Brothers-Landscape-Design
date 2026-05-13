@@ -1,0 +1,78 @@
+{
+  "generated_by": "Claude · SEO optimizer + copywriter skills",
+  "pages": {
+    "home": {
+      "title": "Brothers Landscape & Design | San Diego Landscaping & Masonry",
+      "description": "Expert landscaping, brick masonry, turf installation, and lawn seeding in San Diego, CA. Serving new construction and renovation projects since 2010. Request a free quote today.",
+      "og_title": "Brothers Landscape & Design — San Diego's Trusted Landscape Experts",
+      "og_description": "Transform your outdoor space with Brothers Landscape & Design. Masonry, sodding, seeding, and full landscape services across San Diego.",
+      "og_image": "assets/images/optimized/og-home.jpg",
+      "canonical": "https://brotherslandscapedesign.com/"
+    },
+    "services": {
+      "title": "Landscaping Services | Brothers Landscape & Design San Diego",
+      "description": "Brick & masonry, turf installation, lawn seeding, new construction prep, and renovation services in San Diego, CA. Licensed, insured, and 5-star rated.",
+      "og_title": "Our Services — Brothers Landscape & Design",
+      "og_description": "From masonry walls to lush turf lawns — explore our full range of landscaping services in San Diego.",
+      "og_image": "assets/images/optimized/og-services.jpg",
+      "canonical": "https://brotherslandscapedesign.com/services.html"
+    },
+    "projects": {
+      "title": "Project Gallery | Brothers Landscape & Design San Diego",
+      "description": "Browse completed landscape and masonry projects across San Diego. Real work, real results — view our portfolio of residential and commercial transformations.",
+      "og_title": "Our Work — Brothers Landscape & Design Portfolio",
+      "og_description": "See how we've transformed San Diego outdoor spaces. Browse our masonry, turf, and full landscape project gallery.",
+      "og_image": "assets/images/optimized/og-projects.jpg",
+      "canonical": "https://brotherslandscapedesign.com/projects.html"
+    },
+    "about": {
+      "title": "About Brothers Landscape & Design | San Diego, CA",
+      "description": "Family-owned landscaping company based in San Diego. Learn about our story, our crew, and our commitment to quality craftsmanship since 2010.",
+      "og_title": "About Us — Brothers Landscape & Design",
+      "og_description": "A family-owned San Diego landscaping team dedicated to lasting outdoor craftsmanship. Meet the brothers behind the brand.",
+      "og_image": "assets/images/optimized/og-about.jpg",
+      "canonical": "https://brotherslandscapedesign.com/about.html"
+    },
+    "contact": {
+      "title": "Contact & Free Quote | Brothers Landscape & Design San Diego",
+      "description": "Request a free landscape quote or contact Brothers Landscape & Design at (619) 366-4748. Located at 3311 46th St, San Diego, CA 92105. Mon–Sat 8am–5pm.",
+      "og_title": "Get a Free Quote — Brothers Landscape & Design",
+      "og_description": "Ready to transform your outdoor space? Contact us for a free site assessment. San Diego landscaping done right.",
+      "og_image": "assets/images/optimized/og-contact.jpg",
+      "canonical": "https://brotherslandscapedesign.com/contact.html"
+    }
+  },
+  "structured_data_templates": {
+    "LocalBusiness": {
+      "@context": "https://schema.org",
+      "@type": "LandscapeService",
+      "name": "Brothers Landscape & Design",
+      "image": "https://brotherslandscapedesign.com/assets/images/optimized/og-home.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3311 46th St",
+        "addressLocality": "San Diego",
+        "addressRegion": "CA",
+        "postalCode": "92105",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 32.7394,
+        "longitude": -117.0888
+      },
+      "telephone": "+16193664748",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ],
+      "priceRange": "$$",
+      "url": "https://brotherslandscapedesign.com",
+      "sameAs": []
+    }
+  }
+}

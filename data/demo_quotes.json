@@ -1,0 +1,53 @@
+{
+  "generated_by": "Claude · test generator skill",
+  "records": [
+    {
+      "id": "demo-quote-001",
+      "name": "Maria Gonzalez",
+      "email": "maria.g@example.com",
+      "phone": "(619) 555-0101",
+      "property_address": "4412 Orange Ave, San Diego, CA 92105",
+      "service_type": "masonry",
+      "description": "Need a retaining wall along the back fence line, approximately 40 feet long and 3 feet high. Existing wall is crumbling.",
+      "budget_range": "5k-15k",
+      "preferred_start": "2025-03-15",
+      "referral_source": "google",
+      "consent": true,
+      "submitted_at": "2025-01-15T14:32:00Z",
+      "status": "new",
+      "notes": ""
+    },
+    {
+      "id": "demo-quote-002",
+      "name": "James Whitfield",
+      "email": "jwhitfield@example.com",
+      "phone": "(619) 555-0202",
+      "property_address": "2910 Broadway, San Diego, CA 92102",
+      "service_type": "sodding",
+      "description": "Front and back yard are all dirt. Want full sod installation with new irrigation. Front yard roughly 800 sq ft, backyard 1,200 sq ft.",
+      "budget_range": "5k-15k",
+      "preferred_start": "2025-02-01",
+      "referral_source": "referral",
+      "consent": true,
+      "submitted_at": "2025-01-16T09:10:00Z",
+      "status": "contacted",
+      "notes": "Called back Jan 16. Site visit scheduled Jan 20."
+    },
+    {
+      "id": "demo-quote-003",
+      "name": "Linda Torres",
+      "email": "ltorres@example.com",
+      "phone": "(619) 555-0303",
+      "property_address": "1850 E St, Chula Vista, CA 91913",
+      "service_type": "new-construction",
+      "description": "New home, builder handed off exterior. Need full landscape package: grading, irrigation, turf, and concrete front walkway.",
+      "budget_range": "15k-30k",
+      "preferred_start": "2025-04-01",
+      "referral_source": "yard-sign",
+      "consent": true,
+      "submitted_at": "2025-01-17T16:45:00Z",
+      "status": "quoted",
+      "notes": "Quote sent Jan 18 — $22,400 for full scope."
+    }
+  ]
+}

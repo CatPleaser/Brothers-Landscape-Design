@@ -1,0 +1,15 @@
+<!-- Service Card Component · Reusable · Populated by JS loop -->
+<!-- Template: clone this with JS, insert content from services_list array -->
+<article class="service-card" data-service-id="{{id}}" aria-label="{{title}}">
+  <div class="service-card__outer">
+    <div class="service-card__inner">
+      <div class="service-card__icon" aria-hidden="true">{{icon}}</div>
+      <span class="eyebrow service-card__tag">{{tag}}</span>
+      <h3 class="service-card__title">{{title}}</h3>
+      <p class="service-card__body">{{short}}</p>
+      <a href="/services.html#{{id}}" class="service-card__link" aria-label="Learn more about {{title}}">
+        Learn More <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</article>

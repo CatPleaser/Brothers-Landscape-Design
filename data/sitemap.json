@@ -1,0 +1,80 @@
+{
+  "generated_by": "Claude · sitemap generator skill",
+  "site_name": "Brothers Landscape & Design",
+  "base_url": "https://brotherslandscapedesign.com",
+  "pages": [
+    {
+      "id": "home",
+      "slug": "/",
+      "file": "index.html",
+      "title": "Brothers Landscape & Design — San Diego Landscaping Experts",
+      "sections": [
+        {"id": "nav",      "component": "navigation"},
+        {"id": "hero",     "component": "hero",         "copy_key": "home_hero"},
+        {"id": "intro",    "component": "text-block",   "copy_key": "home_intro"},
+        {"id": "services", "component": "service-grid", "copy_key": "services_list"},
+        {"id": "stats",    "component": "stat-band",    "copy_key": "home_stats"},
+        {"id": "projects", "component": "project-grid", "copy_key": "projects_list"},
+        {"id": "cta",      "component": "cta-band",     "copy_key": "home_cta"},
+        {"id": "footer",   "component": "footer"}
+      ]
+    },
+    {
+      "id": "services",
+      "slug": "/services.html",
+      "file": "services.html",
+      "title": "Our Services — Brothers Landscape & Design",
+      "sections": [
+        {"id": "nav",          "component": "navigation"},
+        {"id": "page-hero",    "component": "page-hero",    "copy_key": "services_hero"},
+        {"id": "service-list", "component": "service-cards","copy_key": "services_list"},
+        {"id": "process",      "component": "process-steps","copy_key": "services_process"},
+        {"id": "cta",          "component": "cta-band",     "copy_key": "services_cta"},
+        {"id": "footer",       "component": "footer"}
+      ]
+    },
+    {
+      "id": "projects",
+      "slug": "/projects.html",
+      "file": "projects.html",
+      "title": "Project Gallery — Brothers Landscape & Design",
+      "sections": [
+        {"id": "nav",     "component": "navigation"},
+        {"id": "page-hero","component": "page-hero",   "copy_key": "projects_hero"},
+        {"id": "filters", "component": "filter-bar"},
+        {"id": "gallery", "component": "project-grid", "copy_key": "projects_list"},
+        {"id": "cta",     "component": "cta-band",     "copy_key": "projects_cta"},
+        {"id": "footer",  "component": "footer"}
+      ]
+    },
+    {
+      "id": "about",
+      "slug": "/about.html",
+      "file": "about.html",
+      "title": "About Us — Brothers Landscape & Design",
+      "sections": [
+        {"id": "nav",    "component": "navigation"},
+        {"id": "page-hero","component":"page-hero",   "copy_key": "about_hero"},
+        {"id": "story",  "component": "split-content","copy_key": "about_story"},
+        {"id": "values", "component": "icon-grid",   "copy_key": "about_values"},
+        {"id": "team",   "component": "team-grid",   "copy_key": "about_team"},
+        {"id": "cta",    "component": "cta-band",    "copy_key": "about_cta"},
+        {"id": "footer", "component": "footer"}
+      ]
+    },
+    {
+      "id": "contact",
+      "slug": "/contact.html",
+      "file": "contact.html",
+      "title": "Contact & Request a Quote — Brothers Landscape & Design",
+      "sections": [
+        {"id": "nav",       "component": "navigation"},
+        {"id": "page-hero", "component": "page-hero",  "copy_key": "contact_hero"},
+        {"id": "info",      "component": "contact-info","copy_key": "contact_info"},
+        {"id": "quote-form","component": "quote-form", "copy_key": "contact_form"},
+        {"id": "map",       "component": "map-embed"},
+        {"id": "footer",    "component": "footer"}
+      ]
+    }
+  ]
+}

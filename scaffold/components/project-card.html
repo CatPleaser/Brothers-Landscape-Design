@@ -1,0 +1,27 @@
+<!-- Project Card Component · Gallery grid · Hover overlay -->
+<article class="project-card" data-project-id="{{id}}" data-tag="{{tag}}" aria-label="{{title}}">
+  <div class="project-card__outer">
+    <div class="project-card__inner">
+      <div class="project-card__img-wrap">
+        <img
+          src="{{image}}"
+          alt="{{title}} — Brothers Landscape & Design project in {{location}}"
+          loading="lazy"
+          width="600"
+          height="400"
+          class="project-card__img"
+        >
+        <!-- Hover overlay -->
+        <div class="project-card__overlay" aria-hidden="true">
+          <span class="project-card__tag-pill">{{tag}}</span>
+          <a href="/projects.html#{{id}}" class="btn btn--white btn--sm">View Project →</a>
+        </div>
+      </div>
+      <div class="project-card__meta">
+        <span class="project-card__location">{{location}}</span>
+        <h3 class="project-card__title">{{title}}</h3>
+        <p class="project-card__blurb">{{blurb}}</p>
+      </div>
+    </div>
+  </div>
+</article>

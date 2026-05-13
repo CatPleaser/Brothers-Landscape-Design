@@ -1,0 +1,40 @@
+{
+  "generated_by": "Claude · audit skill",
+  "timestamp": "2025-01-01T00:00:00Z",
+  "project_root": "C:\\Users\\Utente\\OneDrive\\Desktop\\Siti Di Prova\\Brothers Landscape & Design",
+  "expected_structure": {
+    "directories": [
+      "audit", "config", "data", "data/schemas",
+      "design", "design/wireframes",
+      "qa", "scaffold", "scaffold/components",
+      "scripts", "src", "src/css", "src/js",
+      "assets", "assets/images", "assets/images/optimized",
+      "public"
+    ],
+    "key_files": [
+      "index.html",
+      "src/css/main.css",
+      "src/js/main.js",
+      "design/palette.json",
+      "design/typography.txt",
+      "design/wireframes.json",
+      "data/sitemap.json",
+      "data/meta.json",
+      "data/content.json",
+      "data/schemas/quote.json",
+      "data/schemas/booking.json",
+      "data/demo_bookings.json",
+      "data/demo_quotes.json",
+      "data/images_map.json",
+      "config/dev.json",
+      "scripts/db-init.js",
+      "scripts/optimize-images.js",
+      "qa/accessibility_report.md",
+      "qa/seo.md",
+      "qa/progress.md"
+    ]
+  },
+  "detected": {
+    "note": "Populate this object at runtime by scanning the actual folder. List logos, images, HTML, CSS, and JS data files found."
+  }
+}

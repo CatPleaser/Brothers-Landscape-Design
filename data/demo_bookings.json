@@ -1,0 +1,19 @@
+{
+  "generated_by": "Claude · test generator skill",
+  "records": [
+    {
+      "id": "demo-booking-001",
+      "quote_id": "demo-quote-002",
+      "scheduled_date": "2025-01-20",
+      "scheduled_time": "08:30",
+      "assigned_crew": "Crew A",
+      "job_address": "2910 Broadway, San Diego, CA 92102",
+      "service_type": "sodding",
+      "estimated_hours": 6,
+      "status": "scheduled",
+      "created_at": "2025-01-16T09:30:00Z",
+      "updated_at": "2025-01-16T09:30:00Z",
+      "completion_notes": ""
+    }
+  ]
+}

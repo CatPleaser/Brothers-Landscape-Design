@@ -1,0 +1,195 @@
+{
+  "generated_by": "Claude · copywriter skill",
+  "home_hero": {
+    "eyebrow": "San Diego · Est. 2010",
+    "headline": "We Shape Landscapes That Last Generations",
+    "subheadline": "Expert masonry, turf installation, and landscape design for San Diego homes and new developments. Built to endure. Designed to impress.",
+    "cta_primary": "Request a Free Quote",
+    "cta_secondary": "View Our Work"
+  },
+  "home_intro": {
+    "eyebrow": "Who We Are",
+    "headline": "Rooted in San Diego. Built on Craft.",
+    "body": "Brothers Landscape & Design is a family-owned team that has been transforming San Diego outdoor spaces since 2010. We bring old-world masonry skills together with modern turf and landscape science to create properties that are beautiful, durable, and low-maintenance. Every project we take on becomes part of our portfolio — and part of the neighborhood."
+  },
+  "home_stats": [
+    { "number": "120+", "label": "Projects Completed" },
+    { "number": "14",   "label": "Years in San Diego" },
+    { "number": "5.0★", "label": "Average Client Rating" },
+    { "number": "100%", "label": "Licensed & Insured" }
+  ],
+  "home_cta": {
+    "headline": "Your Dream Landscape Starts With a Conversation.",
+    "body": "We serve San Diego and surrounding areas. Contact us for a free site assessment and personalized quote — no obligation, no pressure.",
+    "cta": "Get Your Free Quote"
+  },
+  "services_hero": {
+    "eyebrow": "What We Do",
+    "headline": "Every Service, Delivered with Precision",
+    "subheadline": "From foundational masonry to lush finished turf, we handle every phase of your outdoor project."
+  },
+  "services_cta": {
+    "headline": "Not Sure Which Service You Need?",
+    "body": "Tell us about your project and we'll recommend the right approach. Free consultation, no commitment.",
+    "cta": "Talk to Our Team"
+  },
+  "services_process": [
+    { "step": "01", "title": "Free Site Assessment", "body": "We visit your property, understand your goals, and take measurements at no cost to you." },
+    { "step": "02", "title": "Detailed Proposal",    "body": "You receive a written scope of work, timeline, and fixed-price quote within 48 hours." },
+    { "step": "03", "title": "Skilled Execution",    "body": "Our licensed crew completes the work on schedule, keeping your property clean throughout." },
+    { "step": "04", "title": "Final Walkthrough",    "body": "We review every detail with you before we consider the job complete. Your satisfaction is mandatory." }
+  ],
+  "services_list": [
+    {
+      "id": "masonry",
+      "icon": "🧱",
+      "tag": "Masonry",
+      "title": "Brick & Masonry Works",
+      "short": "Structural beauty, built to last. We craft retaining walls, patios, pathways, fire pits, and decorative stonework using premium materials and time-tested techniques.",
+      "long": "Our masonry team brings decades of combined experience to every project. Whether you need a structural retaining wall to control erosion, a hand-laid brick patio for outdoor entertaining, or a custom stone fireplace surround, we design and build it to withstand San Diego's climate and stand as a landmark on your property. Materials: natural stone, clay brick, concrete block, pavers, mortar-set tile.",
+      "image": "assets/images/optimized/service-masonry.webp"
+    },
+    {
+      "id": "sodding",
+      "icon": "🌿",
+      "tag": "Turf",
+      "title": "Sodding & Turf Installation",
+      "short": "Instant lawns, properly prepared. We grade, amend the soil, lay premium sod varieties, and get your lawn established correctly from day one.",
+      "long": "A beautiful lawn starts underground. Before a single roll of sod goes down, we grade the area for proper drainage, amend the soil with organic matter, and install irrigation if needed. We source locally adapted sod varieties including Bermuda, Zoysia, and Fescue blends — matching the cultivar to your sun exposure, foot traffic, and water budget. The result is a dense, healthy lawn that roots deep and resists drought.",
+      "image": "assets/images/optimized/service-sodding.webp"
+    },
+    {
+      "id": "seeding",
+      "icon": "🌱",
+      "tag": "Seeding",
+      "title": "Seeding & Lawn Establishment",
+      "short": "Cost-effective lawn creation from the ground up. We prepare the seedbed, apply premium seed blends, and guide germination so you get full, even coverage.",
+      "long": "Seeding is the most economical path to a full lawn, and when done correctly it produces a stronger, deeper root system than sod. Our process includes scalp-mowing or killing existing vegetation, power-raking the seedbed, applying a starter fertilizer, broadcasting a calibrated seed blend by hydroseeding or mechanical spreader, and providing a written germination-care schedule. We follow up with a 30-day check-in.",
+      "image": "assets/images/optimized/service-seeding.webp"
+    },
+    {
+      "id": "new-construction",
+      "icon": "🏗️",
+      "tag": "New Construction",
+      "title": "Services for New Construction",
+      "short": "We partner with builders and developers to deliver complete exterior packages — grading, drainage, hardscape, and soft landscaping — on schedule and on budget.",
+      "long": "New construction projects demand a landscape partner who understands construction sequencing, works alongside other trades, and delivers a finished exterior that matches the architectural vision. Brothers Landscape & Design handles the full exterior scope: rough grading and compaction, drainage system installation, hardscape (driveways, walkways, patios), irrigation system rough-in and trim-out, and final soft landscaping including lawn, trees, shrubs, and ground cover. We hold general liability and workers' comp insurance and can be added to your project's COI.",
+      "image": "assets/images/optimized/service-new-construction.webp"
+    },
+    {
+      "id": "renovation",
+      "icon": "🔨",
+      "tag": "Renovation",
+      "title": "Renovation & Restoration",
+      "short": "Transform an aging or neglected outdoor space into something you're proud of. We assess, plan, and execute landscape renovations with minimal disruption to your daily life.",
+      "long": "Whether your landscape has outgrown its original design, suffered drought damage, or simply never lived up to its potential, we can help. Our renovation process starts with an honest assessment of what's worth keeping and what needs to go. We develop a phased renovation plan that fits your budget, often keeping valuable mature trees and hardscape elements while renewing turf, planting beds, irrigation, and decorative features. Result: a refreshed property that feels brand new.",
+      "image": "assets/images/optimized/service-renovation.webp"
+    }
+  ],
+  "projects_hero": {
+    "eyebrow": "Our Portfolio",
+    "headline": "From Concept to Completion",
+    "subheadline": "Every project here was built by our hands. Browse the results."
+  },
+  "projects_cta": {
+    "headline": "Ready to Start Your Project?",
+    "body": "Join over 120 San Diego property owners who trusted us with their outdoor spaces.",
+    "cta": "Request a Free Quote"
+  },
+  "projects_list": [
+    {
+      "id": "proj-001",
+      "title": "Mission Hills Retaining Wall & Patio",
+      "tag": "Masonry",
+      "location": "Mission Hills, San Diego",
+      "blurb": "A failing hillside slope became a dramatic two-tier natural stone retaining wall system with a flagstone patio. The wall now supports over 800 sq ft of usable backyard space.",
+      "image": "assets/images/optimized/project-001.webp"
+    },
+    {
+      "id": "proj-002",
+      "title": "North Park Backyard Turf Renovation",
+      "tag": "Turf",
+      "location": "North Park, San Diego",
+      "blurb": "Dead grass and cracked concrete gave way to a Zoysia lawn, new drip irrigation, and low-water drought-tolerant borders. Water use dropped 40% immediately.",
+      "image": "assets/images/optimized/project-002.webp"
+    },
+    {
+      "id": "proj-003",
+      "title": "Chula Vista New Construction Package",
+      "tag": "New Construction",
+      "location": "Chula Vista, CA",
+      "blurb": "Full exterior package for a 12-unit residential development: grading, concrete driveways, turf lawns, and drought-tolerant streetscape plantings. Completed in 6 weeks.",
+      "image": "assets/images/optimized/project-003.webp"
+    },
+    {
+      "id": "proj-004",
+      "title": "La Mesa Front Yard Seeding & Borders",
+      "tag": "Seeding",
+      "location": "La Mesa, CA",
+      "blurb": "Hydroseeded Fescue blend on a regraded front yard, edged with hand-laid brick borders and topped with decomposed granite paths. 95% coverage in 3 weeks.",
+      "image": "assets/images/optimized/project-004.webp"
+    },
+    {
+      "id": "proj-005",
+      "title": "Kensington Garden Restoration",
+      "tag": "Renovation",
+      "location": "Kensington, San Diego",
+      "blurb": "A 1950s garden with overgrown shrubs and crumbling brick borders was restored to a clean, cohesive outdoor room. Original citrus trees preserved; everything else renewed.",
+      "image": "assets/images/optimized/project-005.webp"
+    },
+    {
+      "id": "proj-006",
+      "title": "Point Loma Fire Pit & Seat Wall",
+      "tag": "Masonry",
+      "location": "Point Loma, San Diego",
+      "blurb": "Custom cast-concrete fire pit with matching curved seat wall and decomposed granite surround. Built to HOA specifications. Photography-ready result after 3-week build.",
+      "image": "assets/images/optimized/project-006.webp"
+    }
+  ],
+  "about_hero": {
+    "eyebrow": "Our Story",
+    "headline": "Two Brothers, One Standard of Excellence",
+    "subheadline": "Family-owned, San Diego rooted, craft-obsessed."
+  },
+  "about_story": {
+    "eyebrow": "Our Origin",
+    "headline": "Started Small. Built Big.",
+    "body": "Brothers Landscape & Design was founded by two brothers who grew up working in their father's masonry crew. What started as weekend side work became a full-time business in 2010 — and we've been growing ever since. Today we're a team of licensed, insured landscape and masonry professionals serving all of San Diego County. Our work ethic hasn't changed: we show up on time, we do the job right, and we stand behind everything we build."
+  },
+  "about_values": [
+    { "icon": "🏅", "title": "Craftsmanship First",   "body": "We take pride in doing things correctly, not just quickly. Every joint, every grade, every seam is finished to last." },
+    { "icon": "🤝", "title": "Honest Communication",   "body": "No surprise costs, no vague timelines. We give you a clear scope and a fixed price before any work begins." },
+    { "icon": "🌱", "title": "Environmental Care",     "body": "We design for water efficiency, use locally adapted plants, and minimize site disturbance during construction." },
+    { "icon": "📋", "title": "Fully Licensed",         "body": "General liability insurance, workers' comp, and California contractor licensing. You're protected." }
+  ],
+  "about_team": [
+    { "name": "The Team", "role": "Licensed Landscape & Masonry Professionals", "note": "Replace with real team photos and bios when available. Placeholder: use team-placeholder.webp." }
+  ],
+  "about_cta": {
+    "headline": "Work With a Team That Cares.",
+    "body": "We're not the biggest landscaping company in San Diego. We're the most careful. Call or request a quote and see the difference.",
+    "cta": "Get in Touch"
+  },
+  "contact_hero": {
+    "eyebrow": "Get In Touch",
+    "headline": "Let's Talk About Your Project",
+    "subheadline": "We offer free site assessments with no obligation. Tell us what you need."
+  },
+  "contact_info": {
+    "address": { "label": "Address", "value": "3311 46th St, San Diego, CA 92105" },
+    "phone":   { "label": "Phone",   "value": "+1 619 366 4748", "href": "tel:+16193664748" },
+    "hours":   { "label": "Hours",   "value": "Mon–Sat 08:00–17:00 · Sunday Closed" }
+  },
+  "contact_form": {
+    "headline": "Request a Free Quote",
+    "step1_label": "Your Information",
+    "step2_label": "Project Details",
+    "step3_label": "Confirmation",
+    "submit_cta": "Send My Request",
+    "success_message": "Thank you! We'll be in touch within 1 business day to schedule your free site assessment.",
+    "fields_step1": ["Full Name", "Email Address", "Phone Number", "Property Address"],
+    "fields_step2": ["Service Type (select)", "Project Description (textarea)", "Estimated Budget Range (select)", "Preferred Start Date", "How did you hear about us? (select)"],
+    "budget_options": ["Under $2,000", "$2,000–$5,000", "$5,000–$15,000", "$15,000–$30,000", "$30,000+", "Not sure yet"],
+    "service_options": ["Brick & Masonry Works", "Sodding / Turf Installation", "Seeding / Lawn Establishment", "New Construction Services", "Renovation / Restoration", "Multiple Services / Full Project"]
+  }
+}

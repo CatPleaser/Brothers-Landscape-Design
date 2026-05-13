@@ -1,0 +1,103 @@
+{
+  "generated_by": "Claude · wireframe generator skill",
+  "format": "ASCII-structural + JSON layout descriptors",
+  "pages": {
+    "home": {
+      "viewport_note": "Mobile-first; show desktop layout at >=1024px",
+      "sections": [
+        {
+          "id": "nav",
+          "layout": "floating glass pill · centered · position:fixed · top:1.5rem · z-index:100",
+          "elements": ["logo-left", "links-center [Services|Projects|About|Contact]", "CTA-button-right [Get a Quote]"],
+          "mobile": "logo-left + hamburger-right · menu: fullscreen overlay with staggered link reveal"
+        },
+        {
+          "id": "hero",
+          "layout": "full-viewport-height (min-h:100dvh) · split asymmetric: 60% left text / 40% right image stack",
+          "background": "linen-cream #F7F4EF · subtle grain overlay (fixed pseudo-element, opacity 0.025)",
+          "elements": [
+            "eyebrow-tag: 'San Diego · Est. 2010'",
+            "H1 (Cormorant Garamond 700): 'We Shape Landscapes That Last Generations'",
+            "subheadline (DM Sans 300): 'Expert masonry, turf installation, and landscape design for San Diego homes and new developments.'",
+            "CTA row: [primary-btn: 'Request a Free Quote'] [secondary-link: 'View Our Work ↓']",
+            "right: stacked image cards (3 photos, overlapping, slight rotation, double-bezel styling)",
+            "bottom-left: stat strip [120+ Projects · 14 Years Experience · 5★ Rated]"
+          ],
+          "mobile": "single-column · image stack becomes single full-width image above text fold"
+        },
+        {
+          "id": "services",
+          "layout": "asymmetric bento grid: 2 large + 3 small cards · background: #EDE9E2",
+          "elements": [
+            "section eyebrow: 'What We Do'",
+            "section H2: 'Built With Craft. Grown With Care.'",
+            "5 service cards (see component spec below)",
+            "bottom CTA link: 'Explore All Services →'"
+          ],
+          "mobile": "single-column card stack"
+        },
+        {
+          "id": "stats",
+          "layout": "full-width dark band (#161914) · 4 stats centered · horizontal rule above and below",
+          "elements": ["120+ Projects Completed", "14 Years in San Diego", "5.0 ★ Average Rating", "100% Licensed & Insured"]
+        },
+        {
+          "id": "projects",
+          "layout": "masonry 3-column grid · background: linen-cream",
+          "elements": [
+            "section eyebrow: 'Recent Work'",
+            "section H2: 'From Concept to Completion'",
+            "6 project cards (image + title + tag + hover overlay with CTA)",
+            "bottom CTA: [View Full Gallery] button"
+          ],
+          "mobile": "2-column grid, 3 visible + 'Load More' button"
+        },
+        {
+          "id": "cta",
+          "layout": "full-width · background: --clr-primary (#2C4A2E) · centered text + button",
+          "elements": [
+            "H2 (Cormorant Garamond italic white): 'Your Dream Landscape Starts With a Conversation.'",
+            "body (DM Sans white/80): 'We serve San Diego and surrounding areas. Contact us for a free site assessment.'",
+            "CTA button (background: --clr-accent, text: white): 'Get Your Free Quote'"
+          ]
+        },
+        {
+          "id": "footer",
+          "layout": "4-column grid on dark (#161914): Logo+tagline | Navigation | Services | Contact",
+          "elements": [
+            "logo + tagline",
+            "nav links: Home, Services, Projects, About, Contact",
+            "service links: Brick & Masonry, Sodding, Seeding, New Construction, Renovation",
+            "contact block: address, phone, hours",
+            "bottom bar: copyright · license · privacy policy link"
+          ],
+          "mobile": "single-column accordion"
+        }
+      ]
+    },
+    "services": {
+      "sections": [
+        {"id": "page-hero", "layout": "half-height · dark overlay on background image · centered text · breadcrumb above H1"},
+        {"id": "service-cards", "layout": "vertical card list (full-width alternating: image-left/image-right) · each card: image 50% + text 50%"},
+        {"id": "process", "layout": "numbered horizontal timeline (desktop) / vertical accordion (mobile) · 4 steps"},
+        {"id": "cta-band", "layout": "same as home cta-band"}
+      ]
+    },
+    "projects": {
+      "sections": [
+        {"id": "page-hero", "layout": "half-height · background collage of project images"},
+        {"id": "filter-bar", "layout": "pill-button filters: All | Masonry | Turf | Seeding | New Construction | Renovation"},
+        {"id": "gallery", "layout": "masonry 3-column · 12 cards · infinite scroll or pagination"},
+        {"id": "cta-band", "layout": "same as home cta-band"}
+      ]
+    },
+    "contact": {
+      "sections": [
+        {"id": "page-hero", "layout": "half-height · minimal · H1 + subheadline only"},
+        {"id": "contact-info", "layout": "3-column: Address card | Phone+Hours card | Map card"},
+        {"id": "quote-form", "layout": "2-column: form-left (60%) + summary-right (40%) · multi-step: Step1=PersonalInfo, Step2=ServiceDetails, Step3=Confirmation"},
+        {"id": "map", "layout": "full-width iframe embed for 3311 46th St San Diego"}
+      ]
+    }
+  }
+}

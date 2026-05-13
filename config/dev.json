@@ -1,0 +1,23 @@
+{
+  "generated_by": "Claude · persistence planner skill",
+  "env": "development",
+  "server": {
+    "port": 3000,
+    "host": "localhost"
+  },
+  "storage": {
+    "strategy": "json-flat-file",
+    "data_dir": "./data/db",
+    "files": {
+      "quotes":   "data/db/quotes.json",
+      "bookings": "data/db/bookings.json"
+    },
+    "atomic_writes": true,
+    "note": "For production, set strategy to 'postgres' and add DATABASE_URL env variable"
+  },
+  "admin": {
+    "path": "/admin",
+    "auth": "basic",
+    "note": "Set ADMIN_USER and ADMIN_PASS environment variables. Never commit credentials."
+  }
+}

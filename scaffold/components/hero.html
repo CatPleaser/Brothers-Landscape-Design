@@ -1,0 +1,54 @@
+<!-- Hero Component · Home page · Asymmetric split layout -->
+<section class="hero" aria-labelledby="hero-headline">
+  <!-- Grain overlay (decorative) -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <!-- Left: Text -->
+    <div class="hero__text">
+      <!-- Eyebrow -->
+      <span class="eyebrow" data-content-key="home_hero.eyebrow">San Diego · Est. 2010</span>
+
+      <!-- H1 -->
+      <h1 class="hero__headline" id="hero-headline" data-content-key="home_hero.headline">
+        We Shape Landscapes That Last Generations
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="hero__sub" data-content-key="home_hero.subheadline">
+        Expert masonry, turf installation, and landscape design for San Diego homes and new developments. Built to endure. Designed to impress.
+      </p>
+
+      <!-- CTA Row -->
+      <div class="hero__ctas">
+        <a href="/contact.html" class="btn btn--primary" data-content-key="home_hero.cta_primary">
+          Request a Free Quote
+          <span class="btn__icon" aria-hidden="true">↗</span>
+        </a>
+        <a href="/projects.html" class="btn btn--ghost" data-content-key="home_hero.cta_secondary">
+          View Our Work
+        </a>
+      </div>
+
+      <!-- Stat strip -->
+      <div class="hero__stats" aria-label="Key statistics" role="list">
+        <!-- Populated by JS from data/content.json home_stats -->
+      </div>
+    </div>
+
+    <!-- Right: Stacked image cards -->
+    <div class="hero__images" aria-hidden="true">
+      <div class="img-stack">
+        <div class="img-card img-card--back">
+          <img src="assets/images/optimized/hero-bg-2.webp" alt="" loading="eager" width="400" height="500">
+        </div>
+        <div class="img-card img-card--mid">
+          <img src="assets/images/optimized/hero-bg-3.webp" alt="" loading="eager" width="380" height="480">
+        </div>
+        <div class="img-card img-card--front">
+          <img src="assets/images/optimized/hero-bg-1.webp" alt="Brothers Landscape team working on a masonry project" loading="eager" width="360" height="460">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

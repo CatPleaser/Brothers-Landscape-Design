@@ -1,0 +1,152 @@
+{
+  "team-placeholder": {
+    "-sm": "assets/images/optimized/team-placeholder-sm.webp",
+    "-md": "assets/images/optimized/team-placeholder-md.webp",
+    "-lg": "assets/images/optimized/team-placeholder-lg.webp",
+    "original": "assets/images/optimized/team-placeholder.webp"
+  },
+  "services-hero": {
+    "-sm": "assets/images/optimized/services-hero-sm.webp",
+    "-md": "assets/images/optimized/services-hero-md.webp",
+    "-lg": "assets/images/optimized/services-hero-lg.webp",
+    "original": "assets/images/optimized/services-hero.webp"
+  },
+  "service-sodding": {
+    "-sm": "assets/images/optimized/service-sodding-sm.webp",
+    "-md": "assets/images/optimized/service-sodding-md.webp",
+    "-lg": "assets/images/optimized/service-sodding-lg.webp",
+    "original": "assets/images/optimized/service-sodding.webp"
+  },
+  "service-seeding": {
+    "-sm": "assets/images/optimized/service-seeding-sm.webp",
+    "-md": "assets/images/optimized/service-seeding-md.webp",
+    "-lg": "assets/images/optimized/service-seeding-lg.webp",
+    "original": "assets/images/optimized/service-seeding.webp"
+  },
+  "service-renovation": {
+    "-sm": "assets/images/optimized/service-renovation-sm.webp",
+    "-md": "assets/images/optimized/service-renovation-md.webp",
+    "-lg": "assets/images/optimized/service-renovation-lg.webp",
+    "original": "assets/images/optimized/service-renovation.webp"
+  },
+  "service-new-construction": {
+    "-sm": "assets/images/optimized/service-new-construction-sm.webp",
+    "-md": "assets/images/optimized/service-new-construction-md.webp",
+    "-lg": "assets/images/optimized/service-new-construction-lg.webp",
+    "original": "assets/images/optimized/service-new-construction.webp"
+  },
+  "service-masonry": {
+    "-sm": "assets/images/optimized/service-masonry-sm.webp",
+    "-md": "assets/images/optimized/service-masonry-md.webp",
+    "-lg": "assets/images/optimized/service-masonry-lg.webp",
+    "original": "assets/images/optimized/service-masonry.webp"
+  },
+  "projects-hero": {
+    "-sm": "assets/images/optimized/projects-hero-sm.webp",
+    "-md": "assets/images/optimized/projects-hero-md.webp",
+    "-lg": "assets/images/optimized/projects-hero-lg.webp",
+    "original": "assets/images/optimized/projects-hero.webp"
+  },
+  "project-006": {
+    "-sm": "assets/images/optimized/project-006-sm.webp",
+    "-md": "assets/images/optimized/project-006-md.webp",
+    "-lg": "assets/images/optimized/project-006-lg.webp",
+    "original": "assets/images/optimized/project-006.webp"
+  },
+  "project-005": {
+    "-sm": "assets/images/optimized/project-005-sm.webp",
+    "-md": "assets/images/optimized/project-005-md.webp",
+    "-lg": "assets/images/optimized/project-005-lg.webp",
+    "original": "assets/images/optimized/project-005.webp"
+  },
+  "project-004": {
+    "-sm": "assets/images/optimized/project-004-sm.webp",
+    "-md": "assets/images/optimized/project-004-md.webp",
+    "-lg": "assets/images/optimized/project-004-lg.webp",
+    "original": "assets/images/optimized/project-004.webp"
+  },
+  "project-003": {
+    "-sm": "assets/images/optimized/project-003-sm.webp",
+    "-md": "assets/images/optimized/project-003-md.webp",
+    "-lg": "assets/images/optimized/project-003-lg.webp",
+    "original": "assets/images/optimized/project-003.webp"
+  },
+  "project-002": {
+    "-sm": "assets/images/optimized/project-002-sm.webp",
+    "-md": "assets/images/optimized/project-002-md.webp",
+    "-lg": "assets/images/optimized/project-002-lg.webp",
+    "original": "assets/images/optimized/project-002.webp"
+  },
+  "project-001": {
+    "-sm": "assets/images/optimized/project-001-sm.webp",
+    "-md": "assets/images/optimized/project-001-md.webp",
+    "-lg": "assets/images/optimized/project-001-lg.webp",
+    "original": "assets/images/optimized/project-001.webp"
+  },
+  "page-hero-bg": {
+    "-sm": "assets/images/optimized/page-hero-bg-sm.webp",
+    "-md": "assets/images/optimized/page-hero-bg-md.webp",
+    "-lg": "assets/images/optimized/page-hero-bg-lg.webp",
+    "original": "assets/images/optimized/page-hero-bg.webp"
+  },
+  "og-services": {
+    "-sm": "assets/images/optimized/og-services-sm.webp",
+    "-md": "assets/images/optimized/og-services-md.webp",
+    "-lg": "assets/images/optimized/og-services-lg.webp",
+    "original": "assets/images/optimized/og-services.webp"
+  },
+  "og-projects": {
+    "-sm": "assets/images/optimized/og-projects-sm.webp",
+    "-md": "assets/images/optimized/og-projects-md.webp",
+    "-lg": "assets/images/optimized/og-projects-lg.webp",
+    "original": "assets/images/optimized/og-projects.webp"
+  },
+  "og-home": {
+    "-sm": "assets/images/optimized/og-home-sm.webp",
+    "-md": "assets/images/optimized/og-home-md.webp",
+    "-lg": "assets/images/optimized/og-home-lg.webp",
+    "original": "assets/images/optimized/og-home.webp"
+  },
+  "og-contact": {
+    "-sm": "assets/images/optimized/og-contact-sm.webp",
+    "-md": "assets/images/optimized/og-contact-md.webp",
+    "-lg": "assets/images/optimized/og-contact-lg.webp",
+    "original": "assets/images/optimized/og-contact.webp"
+  },
+  "og-about": {
+    "-sm": "assets/images/optimized/og-about-sm.webp",
+    "-md": "assets/images/optimized/og-about-md.webp",
+    "-lg": "assets/images/optimized/og-about-lg.webp",
+    "original": "assets/images/optimized/og-about.webp"
+  },
+  "hero-bg-3": {
+    "-sm": "assets/images/optimized/hero-bg-3-sm.webp",
+    "-md": "assets/images/optimized/hero-bg-3-md.webp",
+    "-lg": "assets/images/optimized/hero-bg-3-lg.webp",
+    "original": "assets/images/optimized/hero-bg-3.webp"
+  },
+  "hero-bg-2": {
+    "-sm": "assets/images/optimized/hero-bg-2-sm.webp",
+    "-md": "assets/images/optimized/hero-bg-2-md.webp",
+    "-lg": "assets/images/optimized/hero-bg-2-lg.webp",
+    "original": "assets/images/optimized/hero-bg-2.webp"
+  },
+  "hero-bg-1": {
+    "-sm": "assets/images/optimized/hero-bg-1-sm.webp",
+    "-md": "assets/images/optimized/hero-bg-1-md.webp",
+    "-lg": "assets/images/optimized/hero-bg-1-lg.webp",
+    "original": "assets/images/optimized/hero-bg-1.webp"
+  },
+  "contact-hero": {
+    "-sm": "assets/images/optimized/contact-hero-sm.webp",
+    "-md": "assets/images/optimized/contact-hero-md.webp",
+    "-lg": "assets/images/optimized/contact-hero-lg.webp",
+    "original": "assets/images/optimized/contact-hero.webp"
+  },
+  "about-hero": {
+    "-sm": "assets/images/optimized/about-hero-sm.webp",
+    "-md": "assets/images/optimized/about-hero-md.webp",
+    "-lg": "assets/images/optimized/about-hero-lg.webp",
+    "original": "assets/images/optimized/about-hero.webp"
+  }
+}
