@@ -1,64 +1,116 @@
-# Brothers Landscape & Design
+# Brothers Landscape & Design — San Diego Landscaping & Masonry
 
-Production-ready website for a San Diego landscaping and masonry company.
+Production-ready static website + serverless API.
+[![Live Site](https://img.shields.io/badge/live-brotherslandscapedesign.com-blue?style=flat)](https://brotherslandscapedesign.com)
 
-## Quick Start
+## Architecture
+
+- **Frontend**: Pure HTML5/CSS3/JS (no build step). Deployed to **GitHub Pages** (free, CDN).
+- **Backend API**: Express.js serverless functions deployed to **Vercel** (free tier).
+- **Data**: JSON flat-files for quotes/bookings (development). Can swap to Postgres via `config/dev.json`.
+
+## Quick Deploy
+
+### Option A: One-Click (Vercel + GitHub)
+
+1. **Create a GitHub repo** and push this code.
+2. **Import into Vercel**:
+   - Go to [vercel.com/new](https://vercel.com/new)
+   - Choose your GitHub repo
+   - Root directory: leave blank (monorepo: `api/` folder auto-detected)
+   - Vercel will detect `api/index.js` and deploy as serverless functions
+   - Set environment variables:
+     - `ADMIN_USER` (for API basic auth)
+     - `ADMIN_PASS`
+   - Deploy
+3. **Enable GitHub Pages** (static frontend):
+   - Repository → Settings → Pages
+   - Source: `Deploy from a branch`
+   - Branch: `main` / `/(root)` / `index.html`
+   - Save
+   - GitHub Pages URL: `https://<username>.github.io/brothers-landscape-design/`
+
+> **Note**: For a custom domain (brotherslandscapedesign.com), update:
+> - Vercel project settings → Domains (add domain, point to Vercel)
+> - GitHub Pages → Custom domain (optional, or use CNAME redirect)
+
+### Option B: Local Development
 
 ```bash
-# Install dependencies
 npm install
-
-# One-step setup (generates placeholders if no real images, maps images, optimizes, init DB, seed, sitemap)
-npm run install-all
-
-# Or manual steps:
-# 1. Place your real photos in assets/images/raw/ (see scripts/map-images.js for mapping)
-# 2. npm run map-images     # copy/rename to expected filenames
-# 3. npm run optimize-images # generate WebP
-# 4. npm run init-db        # create data/db/
-# 5. npm run seed-demo      # optional demo data
-# 6. npm run build:sitemap  # generate public/sitemap.xml
-
-# Start development server
-npm start
-# → http://localhost:3000
+npm run install-all   # sets up images, DB, seeds, sitemap
+npm start             # http://localhost:3000
 ```
-
-## Admin API
-
-Set credentials via environment variables:
-
-```bash
-export ADMIN_USER=admin ADMIN_PASS=secret
-```
-
-Endpoints:
-- `POST /api/quotes` — public quote form submission
-- `GET /api/quotes` — list all (auth required)
-- `PATCH /api/quotes/:id` — update status/notes (auth required)
-- `GET/POST /api/bookings` — similar auth required
 
 ## Project Structure
 
 ```
-src/css/main.css       — design system, responsive styles
-src/js/main.js          — content injection, navigation, form, gallery filter
-data/content.json       — all copy strings (edit here to change text)
-data/meta.json          — SEO meta tags, Open Graph, structured data
-data/schemas/           — AJV JSON schemas for API validation
-scaffold/components/    — HTML component templates
-design/                 — palette.json, typography.txt, wireframes.json
-assets/images/          — source images (raw/) + optimized WebP
-public/sitemap.xml      — auto-generated sitemap
+.
+├── index.html, services.html, about.html, contact.html, projects.html, privacy.html
+├── src/
+│   ├── css/main.css        # Design system, variables, responsive
+│   └── js/main.js          # Content loader, navigation, multi-step quote form, gallery filter
+├── data/
+│   ├── content.json        # All copy strings (edit here only)
+│   ├── meta.json           # SEO titles, descriptions, OG tags, structured data
+│   ├── sitemap.json        # Sitemap structure
+│   ├── schemas/            # JSON schemas (AJV validation)
+│   └── db/                 # JSON flat-file DB (dev only)
+├── scaffold/               # Component templates
+├── design/                 # palette.json, typography.txt, wireframes.json
+├── assets/
+│   ├── images/             # Source + optimized WebP
+│   └── images/raw/         # Original high-res photos
+├── public/
+│   └── sitemap.xml         # Auto-generated
+├── scripts/
+│   ├── map-images.js       # Map user photos to expected slots
+│   ├── optimize-images.js  # Generate responsive WebP via sharp
+│   ├── generate-sitemap.js # Builds public/sitemap.xml
+│   ├── db-init.js          # Initialize JSON DB
+│   └── seed-demo.js        # Load demo quotes/bookings
+└── api/
+    └── index.js            # Vercel serverless functions (quotes, bookings)
 ```
 
-## Design System
+## Image Pipeline
 
-- **Fonts**: Cormorant Garamond (display) + DM Sans (body)
-- **Colors**: Forest Canopy (#2C4A2E), Harvest Gold (#8B6914), Linen Cream (#F7F4EF), etc.
-- **Accessibility**: WCAG 2.1 AA compliant (skip link, landmarks, contrast, focus-visible, reduced motion).
+Place your original photos in `assets/images/raw/` following the naming pattern:
+- `hero-bg-1.jpg`, `hero-bg-2.jpg`, `hero-bg-3.jpg`
+- `service-masonry.jpg`, `service-sodding.jpg`, `service-seeding.jpg`, `service-new-construction.jpg`, `service-renovation.jpg`
+- `project-001.jpg` … `project-006.jpg`
+- `services-hero.jpg`, `projects-hero.jpg`, `about-hero.jpg`, `contact-hero.jpg`, `page-hero-bg.jpg`
+- `og-home.jpg`, `og-services.jpg`, `og-projects.jpg`, `og-about.jpg`, `og-contact.jpg`
+- `team-placeholder.jpg`
+- `logo.svg`, `logo-white.svg`
 
-## Notes
+Then run:
+```bash
+npm run optimize-images  # Generates assets/images/optimized/*.webp (sm/md/lg + original)
+```
 
-- Real images should be placed in `assets/images/raw/` with names matching "Street View 360*.jpg" pattern, then run `npm run map-images` to assign them to slots.
-- Database uses JSON flat files in `data/db/` for development. For production, configure Postgres in `config/dev.json`.
+All HTML already references WebP from `assets/images/optimized/`.
+
+## Content Changes
+
+All text lives in `data/content.json`. Edit JSON and redeploy — no need to touch HTML.
+
+## Admin API (Vercel)
+
+After deployment, set environment variables in Vercel dashboard:
+- `ADMIN_USER`
+- `ADMIN_PASS`
+
+Endpoints (authenticated, mounted at `/api`):
+- `POST /api/quotes` — public quote form
+- `GET /api/quotes` — list (auth)
+- `PATCH /api/quotes/:id` — update status/notes (auth)
+- `GET/POST/PATCH /api/bookings` — similar
+
+## License
+
+MIT — see `LICENSE` file (add if needed).
+
+---
+
+**Built by Kilo Code** · [brotherslandscapedesign.com](https://brotherslandscapedesign.com)
