@@ -1,0 +1,260 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner:
+    - navigation "Main navigation" [ref=e3]:
+      - generic [ref=e4]:
+        - link "Brothers Landscape & Design — Home" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img "Brothers Landscape & Design" [ref=e6]
+        - list [ref=e7]:
+          - listitem [ref=e8]:
+            - link "Services" [ref=e9] [cursor=pointer]:
+              - /url: /services.html
+          - listitem [ref=e10]:
+            - link "Projects" [ref=e11] [cursor=pointer]:
+              - /url: /projects.html
+          - listitem [ref=e12]:
+            - link "About" [ref=e13] [cursor=pointer]:
+              - /url: /about.html
+          - listitem [ref=e14]:
+            - link "Contact" [ref=e15] [cursor=pointer]:
+              - /url: /contact.html
+        - link "Request a free quote" [ref=e16] [cursor=pointer]:
+          - /url: /contact.html
+          - text: Get a Quote
+          - generic [ref=e17]: ↗
+  - main [ref=e18]:
+    - region "We Shape Landscapes That Last Generations" [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: San Diego · Est. 2010
+          - heading "We Shape Landscapes That Last Generations" [level=1] [ref=e23]
+          - paragraph [ref=e24]: Expert masonry, turf installation, and landscape design for San Diego homes and new developments. Built to endure. Designed to impress.
+          - generic [ref=e25]:
+            - link "Request a Free Quote" [ref=e26] [cursor=pointer]:
+              - /url: /contact.html
+            - link "View Our Work" [ref=e27] [cursor=pointer]:
+              - /url: /projects.html
+          - list "Key statistics" [ref=e28]:
+            - listitem [ref=e29]:
+              - generic [ref=e30]: 120+
+              - generic [ref=e31]: Projects Completed
+            - listitem [ref=e32]:
+              - generic [ref=e33]: "14"
+              - generic [ref=e34]: Years in San Diego
+            - listitem [ref=e35]:
+              - generic [ref=e36]: 5.0★
+              - generic [ref=e37]: Average Client Rating
+            - listitem [ref=e38]:
+              - generic [ref=e39]: 100%
+              - generic [ref=e40]: Licensed & Insured
+        - img [ref=e46]
+    - generic [ref=e48]:
+      - generic [ref=e49]:
+        - generic [ref=e50]: Who We Are
+        - heading "Rooted in San Diego. Built on Craft." [level=2] [ref=e51]
+      - paragraph [ref=e53]: Brothers Landscape & Design is a family-owned team that has been transforming San Diego outdoor spaces since 2010. We bring old-world masonry skills together with modern turf and landscape science to create properties that are beautiful, durable, and low-maintenance. Every project we take on becomes part of our portfolio — and part of the neighborhood.
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e57]: What We Do
+        - heading "Built With Craft. Grown With Care." [level=2] [ref=e58]
+      - generic [ref=e59]:
+        - article "Brick & Masonry Works" [ref=e60]:
+          - generic [ref=e62]:
+            - generic [ref=e63]: 🧱
+            - generic [ref=e64]: Masonry
+            - heading "Brick & Masonry Works" [level=3] [ref=e65]
+            - paragraph [ref=e66]: Structural beauty, built to last. We craft retaining walls, patios, pathways, fire pits, and decorative stonework using premium materials and time-tested techniques.
+            - link "Learn more about Brick & Masonry Works" [ref=e67] [cursor=pointer]:
+              - /url: /services.html#masonry
+              - text: Learn More →
+        - article "Sodding & Turf Installation" [ref=e68]:
+          - generic [ref=e70]:
+            - generic [ref=e71]: 🌿
+            - generic [ref=e72]: Turf
+            - heading "Sodding & Turf Installation" [level=3] [ref=e73]
+            - paragraph [ref=e74]: Instant lawns, properly prepared. We grade, amend the soil, lay premium sod varieties, and get your lawn established correctly from day one.
+            - link "Learn more about Sodding & Turf Installation" [ref=e75] [cursor=pointer]:
+              - /url: /services.html#sodding
+              - text: Learn More →
+        - article "Seeding & Lawn Establishment" [ref=e76]:
+          - generic [ref=e78]:
+            - generic [ref=e79]: 🌱
+            - generic [ref=e80]: Seeding
+            - heading "Seeding & Lawn Establishment" [level=3] [ref=e81]
+            - paragraph [ref=e82]: Cost-effective lawn creation from the ground up. We prepare the seedbed, apply premium seed blends, and guide germination so you get full, even coverage.
+            - link "Learn more about Seeding & Lawn Establishment" [ref=e83] [cursor=pointer]:
+              - /url: /services.html#seeding
+              - text: Learn More →
+        - article "Services for New Construction" [ref=e84]:
+          - generic [ref=e86]:
+            - generic [ref=e87]: 🏗️
+            - generic [ref=e88]: New Construction
+            - heading "Services for New Construction" [level=3] [ref=e89]
+            - paragraph [ref=e90]: We partner with builders and developers to deliver complete exterior packages — grading, drainage, hardscape, and soft landscaping — on schedule and on budget.
+            - link "Learn more about Services for New Construction" [ref=e91] [cursor=pointer]:
+              - /url: /services.html#new-construction
+              - text: Learn More →
+        - article "Renovation & Restoration" [ref=e92]:
+          - generic [ref=e94]:
+            - generic [ref=e95]: 🔨
+            - generic [ref=e96]: Renovation
+            - heading "Renovation & Restoration" [level=3] [ref=e97]
+            - paragraph [ref=e98]: Transform an aging or neglected outdoor space into something you're proud of. We assess, plan, and execute landscape renovations with minimal disruption to your daily life.
+            - link "Learn more about Renovation & Restoration" [ref=e99] [cursor=pointer]:
+              - /url: /services.html#renovation
+              - text: Learn More →
+    - region "Key statistics" [ref=e100]
+    - generic [ref=e102]:
+      - generic [ref=e103]:
+        - generic [ref=e104]: Recent Work
+        - heading "From Concept to Completion" [level=2] [ref=e105]
+      - generic [ref=e106]:
+        - article "Mission Hills Retaining Wall & Patio" [ref=e107]:
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - img "Mission Hills Retaining Wall & Patio — project in Mission Hills, San Diego" [ref=e111]
+              - generic [ref=e112]:
+                - generic [ref=e113]: Masonry
+                - link [ref=e114] [cursor=pointer]:
+                  - /url: /projects.html#proj-001
+                  - text: View Project →
+            - generic [ref=e115]:
+              - text: Mission Hills, San Diego
+              - heading "Mission Hills Retaining Wall & Patio" [level=3] [ref=e116]
+              - paragraph [ref=e117]: A failing hillside slope became a dramatic two-tier natural stone retaining wall system with a flagstone patio. The wall now supports over 800 sq ft of usable backyard space.
+        - article "North Park Backyard Turf Renovation" [ref=e118]:
+          - generic [ref=e120]:
+            - generic [ref=e121]:
+              - img "North Park Backyard Turf Renovation — project in North Park, San Diego" [ref=e122]
+              - generic [ref=e123]:
+                - generic [ref=e124]: Turf
+                - link [ref=e125] [cursor=pointer]:
+                  - /url: /projects.html#proj-002
+                  - text: View Project →
+            - generic [ref=e126]:
+              - text: North Park, San Diego
+              - heading "North Park Backyard Turf Renovation" [level=3] [ref=e127]
+              - paragraph [ref=e128]: Dead grass and cracked concrete gave way to a Zoysia lawn, new drip irrigation, and low-water drought-tolerant borders. Water use dropped 40% immediately.
+        - article "Chula Vista New Construction Package" [ref=e129]:
+          - generic [ref=e131]:
+            - generic [ref=e132]:
+              - img "Chula Vista New Construction Package — project in Chula Vista, CA" [ref=e133]
+              - generic [ref=e134]:
+                - generic [ref=e135]: New Construction
+                - link [ref=e136] [cursor=pointer]:
+                  - /url: /projects.html#proj-003
+                  - text: View Project →
+            - generic [ref=e137]:
+              - text: Chula Vista, CA
+              - heading "Chula Vista New Construction Package" [level=3] [ref=e138]
+              - paragraph [ref=e139]: "Full exterior package for a 12-unit residential development: grading, concrete driveways, turf lawns, and drought-tolerant streetscape plantings. Completed in 6 weeks."
+        - article "La Mesa Front Yard Seeding & Borders" [ref=e140]:
+          - generic [ref=e142]:
+            - generic [ref=e143]:
+              - img "La Mesa Front Yard Seeding & Borders — project in La Mesa, CA" [ref=e144]
+              - generic [ref=e145]:
+                - generic [ref=e146]: Seeding
+                - link [ref=e147] [cursor=pointer]:
+                  - /url: /projects.html#proj-004
+                  - text: View Project →
+            - generic [ref=e148]:
+              - text: La Mesa, CA
+              - heading "La Mesa Front Yard Seeding & Borders" [level=3] [ref=e149]
+              - paragraph [ref=e150]: Hydroseeded Fescue blend on a regraded front yard, edged with hand-laid brick borders and topped with decomposed granite paths. 95% coverage in 3 weeks.
+        - article "Kensington Garden Restoration" [ref=e151]:
+          - generic [ref=e153]:
+            - generic [ref=e154]:
+              - img "Kensington Garden Restoration — project in Kensington, San Diego" [ref=e155]
+              - generic [ref=e156]:
+                - generic [ref=e157]: Renovation
+                - link [ref=e158] [cursor=pointer]:
+                  - /url: /projects.html#proj-005
+                  - text: View Project →
+            - generic [ref=e159]:
+              - text: Kensington, San Diego
+              - heading "Kensington Garden Restoration" [level=3] [ref=e160]
+              - paragraph [ref=e161]: A 1950s garden with overgrown shrubs and crumbling brick borders was restored to a clean, cohesive outdoor room. Original citrus trees preserved; everything else renewed.
+        - article "Point Loma Fire Pit & Seat Wall" [ref=e162]:
+          - generic [ref=e164]:
+            - generic [ref=e165]:
+              - img "Point Loma Fire Pit & Seat Wall — project in Point Loma, San Diego" [ref=e166]
+              - generic [ref=e167]:
+                - generic [ref=e168]: Masonry
+                - link [ref=e169] [cursor=pointer]:
+                  - /url: /projects.html#proj-006
+                  - text: View Project →
+            - generic [ref=e170]:
+              - text: Point Loma, San Diego
+              - heading "Point Loma Fire Pit & Seat Wall" [level=3] [ref=e171]
+              - paragraph [ref=e172]: Custom cast-concrete fire pit with matching curved seat wall and decomposed granite surround. Built to HOA specifications. Photography-ready result after 3-week build.
+      - link "View Full Gallery" [ref=e174] [cursor=pointer]:
+        - /url: /projects.html
+    - region "Your Dream Landscape Starts With a Conversation." [ref=e175]:
+      - generic [ref=e176]:
+        - heading "Your Dream Landscape Starts With a Conversation." [level=2] [ref=e177]
+        - paragraph [ref=e178]: We serve San Diego and surrounding areas. Contact us for a free site assessment and personalized quote — no obligation, no pressure.
+        - link "Get Your Free Quote" [ref=e179] [cursor=pointer]:
+          - /url: /contact.html
+  - contentinfo [ref=e180]:
+    - generic [ref=e181]:
+      - generic [ref=e182]:
+        - link "Brothers Landscape & Design — Home" [ref=e183] [cursor=pointer]:
+          - /url: /
+          - img "Brothers Landscape & Design" [ref=e184]
+        - paragraph [ref=e185]:
+          - text: Built with craft. Grown with care.
+          - text: San Diego's trusted landscape team.
+      - navigation "Footer navigation" [ref=e186]:
+        - heading "Navigate" [level=4] [ref=e187]
+        - list [ref=e188]:
+          - listitem [ref=e189]:
+            - link "Home" [ref=e190] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e191]:
+            - link "Services" [ref=e192] [cursor=pointer]:
+              - /url: /services.html
+          - listitem [ref=e193]:
+            - link "Projects" [ref=e194] [cursor=pointer]:
+              - /url: /projects.html
+          - listitem [ref=e195]:
+            - link "About" [ref=e196] [cursor=pointer]:
+              - /url: /about.html
+          - listitem [ref=e197]:
+            - link "Contact" [ref=e198] [cursor=pointer]:
+              - /url: /contact.html
+      - navigation "Services navigation" [ref=e199]:
+        - heading "Services" [level=4] [ref=e200]
+        - list [ref=e201]:
+          - listitem [ref=e202]:
+            - link "Brick & Masonry" [ref=e203] [cursor=pointer]:
+              - /url: /services.html#masonry
+          - listitem [ref=e204]:
+            - link "Sodding & Turf" [ref=e205] [cursor=pointer]:
+              - /url: /services.html#sodding
+          - listitem [ref=e206]:
+            - link "Seeding & Lawn" [ref=e207] [cursor=pointer]:
+              - /url: /services.html#seeding
+          - listitem [ref=e208]:
+            - link "New Construction" [ref=e209] [cursor=pointer]:
+              - /url: /services.html#new-construction
+          - listitem [ref=e210]:
+            - link "Renovation" [ref=e211] [cursor=pointer]:
+              - /url: /services.html#renovation
+      - generic [ref=e212]:
+        - heading "Contact" [level=4] [ref=e213]
+        - generic [ref=e214]:
+          - paragraph [ref=e215]:
+            - text: 3311 46th St
+            - text: San Diego, CA 92105
+          - paragraph [ref=e216]:
+            - link "+1 619 366 4748" [ref=e217] [cursor=pointer]:
+              - /url: tel:+16193664748
+          - paragraph [ref=e218]:
+            - text: Mon–Sat 08:00–17:00
+            - text: Sunday Closed
+    - generic [ref=e219]:
+      - paragraph [ref=e220]: © 2026 Brothers Landscape & Design. All rights reserved.
+      - link "Privacy Policy" [ref=e222] [cursor=pointer]:
+        - /url: /privacy.html
